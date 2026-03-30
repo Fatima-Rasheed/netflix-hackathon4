@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-brand-red: #E50000;
+  --color-bg-main: #0F0F0F;
+  --color-bg-card: #1A1A1A;
+  --color-bg-card-hover: #2B2B2B;
+  --color-text-main: #FFFFFF;
+  --color-text-muted: #A3A3A3;
+  --color-border-card: #262626;
+  
+  --font-family-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Reset and Global Styles */
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  font-family: var(--font-family-body);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for the vibrant Red Gradient borders or glows if needed */
+.glow-effect {
+  box-shadow: 0 0 15px rgba(229, 0, 0, 0.4);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #FFFFFF, #A3A3A3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
